@@ -29,3 +29,7 @@ summary{cursor:pointer;font-weight:600}
 footer{border-top:1px solid var(--line);padding:28px 0;font-size:14px;color:var(--mute)}
 header a{white-space:nowrap}
 @media(max-width:520px){header nav a.studio{display:none}}
+.badge{display:inline-block;margin-top:22px;line-height:0}.hero .badge img{width:162px;height:54px;max-width:none;border:0;border-radius:9px;box-shadow:none}
+.hero .small{margin-top:12px}
+.gallery{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:18px -24px 8px;padding:4px 24px 18px;-webkit-overflow-scrolling:touch}
+.gallery img{flex:none;width:230px;height:auto;border-radius:22px;border:1px solid var(--line);scroll-snap-align:center}
